@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul { list-style: disc; padding-left: 40px; margin: 0; }
+        ul li { margin: 0; padding: 0; }
+
+        ul li label { display: block; margin: 0; padding: 0; line-height: 1; }
+
+        ul li input[type="text"],
+        ul li input[type="email"] {
+            display: block;
+            width: 190px;
+            max-width: 190px;
+            padding: 2px 4px;
+            box-sizing: border-box;
+        }
+
+        ul li input[type="number"] {
+            display: block;
+            width: 65px;
+            max-width: 65px;
+            padding: 2px 4px;
+            box-sizing: border-box;
+        }
+
+        ul li textarea {
+            display: block;
+            width: 275px;
+            height: 65px;
+            padding: 6px;
+            box-sizing: border-box;
+            resize: vertical;
+        }
+
+        .submit-btn { margin-top: 8px; }
+    </style>
+</head>
+<body>
+    <h1>Beautiful Website</h1>
+    <p>In today's world, <b>knowledge</b> can often feel like a heavy weight, revealing truths that are uncomfortable and sometimes overwhelming. You discover that the more they know, the more you realise how little control you truly have, making awareness almost <i>exhausting</i>. Meanwhile, others live in a state of <b>ignorance</b>, untouched by the stress of global issues, digital overload, and constant information. In a strange way, this creates a contrast where <b>knowledge</b> becomes a burden while <i>ignorance</i> appears blissful, offering a simple escape from the chaos of modern life like this dog below.</p>
+
+    <img src="images.jpg">
+
+    <p>Life is really tiring and without meaning. blessed are those without knowledge, for they can just continue in their ignorance without consequences. <a href="https://www.brainyquote.com/quotes/ernest_renan_404962"> click here</a> </p>
+
+    <h3>Student Information</h3>
+
+    <p>Carefully fill in the form below. Make sure each field works correctly!</p>
+
+    <form action="#" method="get" autocomplete="off">
+        <ul>
+            <li><label for="fullName">Full Name (Name + Surname):</label>
+                <input id="fullName" type="text" name="fullName" placeholder="e.g. Kgadi Selepe"></li>
+            <li><label for="age">Age:</label>
+                <input id="age" type="number" name="age" min="1" max="25"></li>
+            <li><label for="email">Email Address:</label>
+                <input id="email" type="email" name="email" placeholder="kgadiselepe11@gmail.com"></li>
+            <li><label for="message">Your Message:</label>
+                <textarea id="message" name="message" placeholder="Write something interesting..."></textarea></li>
+        </ul>
+
+        <button type="submit" class="submit-btn">Click to Submit</button>
+    </form>
+
+    <script>
+        const form = document.getElementById('studentForm');
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            form.reset();
+                window.location.replace(window.location.pathname + '?cleared=' + Date.now());
+            });
+    </script>
+
+</body>
+</html>
